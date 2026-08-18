@@ -1,0 +1,7 @@
+import{n as e}from"./rolldown-runtime-DkW27tQK.js";import{t}from"./jsx-runtime-DeHZSEgm.js";import{a as n,i as r,r as i}from"./ui-B6_743wG.js";import{n as a,r as o}from"./tokenDocs-BMPTUa_u.js";var s,c,l,u;function d(){return(d=e((()=>{n(),a(),s=t(),c={title:`00 Foundations/Color/Primitive Colors`,parameters:{layout:`padded`}},l={render:()=>(0,s.jsx)(i,{title:`Primitive Colors`,description:`Raw hex values, frozen per 01-varyant-cercevesi.md §1.2. Never referenced directly by components — only semantic/variant-overlay may alias a primitive.`,children:(0,s.jsx)(`div`,{className:`ea-autogrid`,children:o.map(e=>(0,s.jsx)(r,{name:e.name,value:e.value},e.name))})})},l.parameters={...l.parameters,docs:{...l.parameters?.docs,source:{originalSource:`{
+  render: () => <Panel title="Primitive Colors" description="Raw hex values, frozen per 01-varyant-cercevesi.md §1.2. Never referenced directly by components — only semantic/variant-overlay may alias a primitive.">
+      <div className="ea-autogrid">
+        {primitiveColors.map(t => <Swatch key={t.name} name={t.name} value={t.value} />)}
+      </div>
+    </Panel>
+}`,...l.parameters?.docs?.source}}},u=[`PrimitivePalette`]})))()}d();export{l as PrimitivePalette,u as __namedExportsOrder,c as default};

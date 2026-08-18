@@ -1,0 +1,30 @@
+import{n as e}from"./rolldown-runtime-DkW27tQK.js";import{t}from"./jsx-runtime-DeHZSEgm.js";import{a as n,r}from"./ui-B6_743wG.js";var i,a,o,s;function c(){return(c=e((()=>{n(),i=t(),a={title:`00 Foundations/Start`,parameters:{layout:`padded`}},o={render:()=>(0,i.jsxs)(r,{title:`Principles`,description:`Flat 2.0 + contextual cards. One headless behaviour layer, six variant-overlay skins (a–f), token-only styling, mobile-native-first at the 320px baseline.`,children:[(0,i.jsxs)(`ul`,{className:`ea-stack ea-stack--tight`,style:{paddingInlineStart:`var(--ea-primitive-space-5)`,listStyle:`disc`},children:[(0,i.jsx)(`li`,{children:`Token flow is one-directional: primitive → semantic/density/variant-overlay → CSS custom properties. No hand hex in foundations or components.`}),(0,i.jsxs)(`li`,{children:[`Cascade order is fixed: `,(0,i.jsx)(`code`,{children:`reset, tokens, base, layout, components, utilities, overrides`}),` — every rule in `,(0,i.jsx)(`code`,{children:`packages/foundations`}),` lives in exactly one of these layers.`]}),(0,i.jsxs)(`li`,{children:[`Responsive is mobile-first: the `,(0,i.jsx)(`strong`,{children:`viewport`}),` baseline is 320px; bands are 320/480/768/1024/1440. A `,(0,i.jsx)(`strong`,{children:`container`}),` query decides component-level breakpoints, not the page viewport.`]}),(0,i.jsxs)(`li`,{children:[`Layout primitives (Stack/Grid/Split/Sidebar/AppFrame) scale with `,(0,i.jsx)(`strong`,{children:`adaptive-fluid`}),` clamp() spacing instead of jumping between fixed breakpoints — see 01 Layout Lab: Adaptive Fluid.`]}),(0,i.jsxs)(`li`,{children:[`No story may introduce uncontrolled horizontal `,(0,i.jsx)(`strong`,{children:`overflow`}),` at the 320px baseline — see 01 Layout Lab: 320 No Overflow.`]}),(0,i.jsxs)(`li`,{children:[`The `,(0,i.jsx)(`strong`,{children:`safe-area`}),` primitive reserves space for device insets via `,(0,i.jsx)(`code`,{children:`env(safe-area-inset-*)`}),`, never a hardcoded notch value.`]}),(0,i.jsxs)(`li`,{children:[`The `,(0,i.jsx)(`strong`,{children:`appframe`}),` primitive is the outermost header/body/footer grid every page template composes against.`]}),(0,i.jsx)(`li`,{children:`Interaction state is a grammar (X5), not CSS trivia: hover/focus-visible/disabled/checked/selected/expanded/invalid/loading/reduced-motion/forced-colors are all proven in 02 State & A11y Lab.`}),(0,i.jsx)(`li`,{children:`Legacy Figma migration is closed with zero UNKNOWN rows — see Legacy Migration Map, rendered live from the generated token pipeline.`})]}),(0,i.jsx)(`p`,{style:{opacity:.75,maxWidth:`65ch`},children:`This cluster (00 Foundations) proves color, typography, spacing, density, border, radius, elevation, motion, icon, focus, theme and data-viz tokens render correctly before 01 Layout Lab and 02 State & A11y Lab build on top of them, per the §5.1 gate rule: 00–02 görünür ve test edilebilir olmadan sonraki kümeler açılmaz.`})]})},o.parameters={...o.parameters,docs:{...o.parameters?.docs,source:{originalSource:`{
+  render: () => <Panel title="Principles" description="Flat 2.0 + contextual cards. One headless behaviour layer, six variant-overlay skins (a–f), token-only styling, mobile-native-first at the 320px baseline.">
+      <ul className="ea-stack ea-stack--tight" style={{
+      paddingInlineStart: 'var(--ea-primitive-space-5)',
+      listStyle: 'disc'
+    }}>
+        <li>Token flow is one-directional: primitive → semantic/density/variant-overlay → CSS custom properties. No hand hex in foundations or components.</li>
+        <li>Cascade order is fixed: <code>reset, tokens, base, layout, components, utilities, overrides</code> — every rule in <code>packages/foundations</code> lives in exactly one of these layers.</li>
+        <li>Responsive is mobile-first: the <strong>viewport</strong> baseline is 320px; bands are 320/480/768/1024/1440. A <strong>container</strong> query decides component-level breakpoints, not the page viewport.</li>
+        <li>Layout primitives (Stack/Grid/Split/Sidebar/AppFrame) scale with <strong>adaptive-fluid</strong> clamp() spacing instead of jumping between fixed breakpoints — see 01 Layout Lab: Adaptive Fluid.</li>
+        <li>No story may introduce uncontrolled horizontal <strong>overflow</strong> at the 320px baseline — see 01 Layout Lab: 320 No Overflow.</li>
+        <li>The <strong>safe-area</strong> primitive reserves space for device insets via <code>env(safe-area-inset-*)</code>, never a hardcoded notch value.</li>
+        <li>The <strong>appframe</strong> primitive is the outermost header/body/footer grid every page template composes against.</li>
+        <li>Interaction state is a grammar (X5), not CSS trivia: hover/focus-visible/disabled/checked/selected/expanded/invalid/loading/reduced-motion/forced-colors are all proven in 02 State &amp; A11y Lab.</li>
+        <li>Legacy Figma migration is closed with zero UNKNOWN rows — see Legacy Migration Map, rendered live from the generated token pipeline.</li>
+      </ul>
+      <p style={{
+      opacity: 0.75,
+      maxWidth: '65ch'
+    }}>
+        This cluster (00 Foundations) proves color, typography, spacing, density,
+        border, radius, elevation, motion, icon, focus, theme and data-viz tokens
+        render correctly before 01 Layout Lab and 02 State &amp; A11y Lab build on
+        top of them, per the §5.1 gate rule: 00–02 görünür ve test edilebilir
+        olmadan sonraki kümeler açılmaz.
+      </p>
+    </Panel>
+}`,...o.parameters?.docs?.source},description:{story:`Principles — the W0 executable specification. Every rule below is proven by at
+least one story in this Storybook (13-foundation-contract.md §5.1 gate rule):
+this page is an index, not a duplicate source of truth.`,...o.parameters?.docs?.description}}},s=[`Principles`]})))()}c();export{o as Principles,s as __namedExportsOrder,a as default};

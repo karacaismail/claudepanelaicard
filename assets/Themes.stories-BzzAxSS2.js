@@ -1,0 +1,10 @@
+import{n as e}from"./rolldown-runtime-DkW27tQK.js";import{t}from"./jsx-runtime-DeHZSEgm.js";import{a as n,r}from"./ui-B6_743wG.js";function i({theme:e}){return(0,a.jsxs)(`div`,{"data-theme":e,className:`ea-stack`,style:{backgroundColor:`var(--ea-semantic-color-surface-canvas)`,color:`var(--ea-semantic-color-text-primary)`,border:`1px solid var(--ea-semantic-color-border-default)`,borderRadius:`var(--ea-primitive-radius-lg)`,padding:`var(--ea-primitive-space-5)`,flex:`1 1 16rem`},children:[(0,a.jsx)(`strong`,{style:{textTransform:`capitalize`},children:e}),(0,a.jsx)(`div`,{style:{backgroundColor:`var(--ea-semantic-color-action-primary)`,color:`var(--ea-semantic-color-text-on-primary)`,padding:`var(--ea-primitive-space-2) var(--ea-primitive-space-4)`,borderRadius:`var(--ea-primitive-radius-md)`,display:`inline-block`},children:`Primary CTA (#080616 text on #FFB900, never white)`}),(0,a.jsx)(`a`,{href:`#theme-demo`,style:{color:`var(--ea-semantic-color-text-link)`},children:`Link colour resolves per theme`})]})}var a,o,s,c;function l(){return(l=e((()=>{n(),a=t(),o={title:`00 Foundations/Themes`,parameters:{layout:`padded`}},s={render:()=>(0,a.jsx)(r,{title:`Themes`,description:`Three levels: core-mono default -> AEP brand theme -> A-F variant overlay. Light/dark stay first-class; this is a token-only transform, never a fourth theme.`,children:(0,a.jsxs)(`div`,{className:`ea-cluster`,style:{alignItems:`stretch`},children:[(0,a.jsx)(i,{theme:`light`}),(0,a.jsx)(i,{theme:`dark`})]})})},s.parameters={...s.parameters,docs:{...s.parameters?.docs,source:{originalSource:`{
+  render: () => <Panel title="Themes" description="Three levels: core-mono default -> AEP brand theme -> A-F variant overlay. Light/dark stay first-class; this is a token-only transform, never a fourth theme.">
+      <div className="ea-cluster" style={{
+      alignItems: 'stretch'
+    }}>
+        <ThemeCard theme="light" />
+        <ThemeCard theme="dark" />
+      </div>
+    </Panel>
+}`,...s.parameters?.docs?.source}}},c=[`CoreMonoAndBrand`]})))()}l();export{s as CoreMonoAndBrand,c as __namedExportsOrder,o as default};

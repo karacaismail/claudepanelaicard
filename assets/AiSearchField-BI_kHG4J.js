@@ -1,0 +1,5 @@
+import{a as e,n as t}from"./rolldown-runtime-DkW27tQK.js";import{d as n}from"./iframe-Dqgny6GQ.js";import{t as r}from"./jsx-runtime-DeHZSEgm.js";import{i,o as a}from"./ai-command-card.motion-DHPJLEOp.js";function o(e){let t=a(),[n,r]=(0,s.useState)(``);return(0,c.jsxs)(`div`,{"data-scope":`ai-command-card/ai-search-field`,"data-entrance-group":`1`,children:[(0,c.jsx)(`label`,{"data-scope":`ai-command-card/ai-search-label`,htmlFor:`${t.panelId}-search`,children:`Arama ve AI sorgusu`}),(0,c.jsx)(`input`,{id:`${t.panelId}-search`,ref:t.searchFieldRef,type:`search`,role:`searchbox`,value:n,tabIndex:t.isOpen?0:-1,onChange:e=>r(e.target.value),onKeyDown:t=>{t.key===`Enter`&&n.trim().length>0&&e.onAiQuerySubmit(n.trim())}})]})}var s,c;function l(){return(l=t((()=>{s=e(n(),1),i(),c=r(),o.__docgenInfo={description:`[13] §3 — the single search + AI query input. Focus lands here when the
+morph settles (state machine owns that flow). Submission leaves ONLY via
+the onAiQuerySubmit callback; the component knows no data layer.
+
+PR-1 minimal version (MORPH-3 target + focus flow); PR-3 wires suggestions.`,methods:[],displayName:`AiSearchField`}})))()}export{l as n,o as t};

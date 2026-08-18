@@ -1,0 +1,22 @@
+import{n as e}from"./rolldown-runtime-DkW27tQK.js";import{t}from"./jsx-runtime-DeHZSEgm.js";import{a as n,n as r,r as i}from"./ui-B6_743wG.js";import{d as a,n as o}from"./tokenDocs-BMPTUa_u.js";var s,c,l;function u(){return(u=e((()=>{s=`docs/ui-variant-plan/13-foundation-contract.md §3.6 (closed decisions) — rendered here against packages/tokens/dist/storybook/token-docs.json so the migration map never hand-duplicates a token value.`,c=[{legacy:`Border (1–6)`,decision:`SPLIT + RETIRE`,replacement:`border/width: 0/1/2. 1=default, 2=focus/durum şeridi. 3–6 RETIRE`,tokenNamePrefix:`primitive.border-width`},{legacy:`Shadow (XS–XP, 6)`,decision:`MERGE + RETIRE`,replacement:`elevation: none/raised/overlay (3 kademe)`,tokenNamePrefix:`primitive.elevation`},{legacy:`Spacing (12–240)`,decision:`MERGE`,replacement:`space/1..7 = 4/8/12/16/24/32/48; space/8=64, space/9=96 yalnız R3 bölüm boşluğu`,tokenNamePrefix:`primitive.space`},{legacy:`Margin & Padding (4–120)`,decision:`MERGE`,replacement:`Ayrı aile yok; aynı spacing ölçeğini tüketir`,tokenNamePrefix:`primitive.space`},{legacy:`Size (XS–XP, 6)`,decision:`SPLIT`,replacement:`control-height=density (36/44/52); icon (20/24); avatar (20/24/32/40/48/64); container max-width; viewport bantları`,tokenNamePrefix:`primitive.size`},{legacy:`Radius (XS–XP, 6)`,decision:`RENAME`,replacement:`radius: 0/2/4/6/8/pill; pill yalnız kapsül + F input`,tokenNamePrefix:`primitive.radius`},{legacy:`Pseudo classes (Active/DeActive × 6 durum)`,decision:`SPLIT`,replacement:`X5 Interaction State Grammar'a dağılır; Active/DeActive RETIRE — [aria-selected]/[aria-pressed]/[aria-current] kullanılır`,tokenNamePrefix:null},{legacy:`Style colors (Succes/Info/Warning/Danger/Disabled × L/D)`,decision:`SPLIT`,replacement:`Success/Info/Warning = semantic status; Danger ayrımı (action.danger); Disabled = etkileşim-durumu opaklık token'ı`,tokenNamePrefix:`semantic.color`},{legacy:`"Cihaza göre/değil" notları`,decision:`RENAME`,replacement:`Ölçülebilir sözleşme: min viewport 320px; shell=media query, bileşen=container query; hover yalnız (hover:hover) and (pointer:fine)`,tokenNamePrefix:`primitive.size.viewport`},{legacy:`Frame 9 ("Liste paylaşılacan…")`,decision:`KAPALI — kapsam dışı`,replacement:`Owner kararı: bağlamsız anotasyon; token/component kontratının parçası değil`,tokenNamePrefix:null}],l={_source:s,rows:c}})))()}function d(e){return e?a(`primitive`).concat(a(`semantic`)).filter(t=>t.name.startsWith(e)).length:0}var f,p,m,h;function g(){return(g=e((()=>{n(),u(),o(),f=t(),p={title:`00 Foundations/Legacy Migration Map`,parameters:{layout:`padded`}},m={render:()=>(0,f.jsx)(i,{title:`Legacy Migration Map`,description:`Every legacy Figma 'Variants' cluster closes to KEEP/RENAME/SPLIT/MERGE/RETIRE with zero UNKNOWN rows (13-foundation-contract.md §3.6). The 'live tokens' column is counted directly from the generated token-docs JSON, not retyped.`,children:(0,f.jsx)(r,{columns:[{key:`legacy`,label:`Eski küme (legacy)`},{key:`decision`,label:`Karar`},{key:`replacement`,label:`Yeni karşılık`},{key:`live`,label:`Live tokens (token-docs.json)`}],rows:l.rows.map(e=>({legacy:e.legacy,decision:e.decision,replacement:e.replacement,live:e.tokenNamePrefix?`${d(e.tokenNamePrefix)} token(s) under "${e.tokenNamePrefix}.*"`:`n/a — behavioural/ARIA decision, not a token`}))})})},m.parameters={...m.parameters,docs:{...m.parameters?.docs,source:{originalSource:`{
+  render: () => <Panel title="Legacy Migration Map" description="Every legacy Figma 'Variants' cluster closes to KEEP/RENAME/SPLIT/MERGE/RETIRE with zero UNKNOWN rows (13-foundation-contract.md §3.6). The 'live tokens' column is counted directly from the generated token-docs JSON, not retyped.">
+      <KvTable columns={[{
+      key: 'legacy',
+      label: 'Eski küme (legacy)'
+    }, {
+      key: 'decision',
+      label: 'Karar'
+    }, {
+      key: 'replacement',
+      label: 'Yeni karşılık'
+    }, {
+      key: 'live',
+      label: 'Live tokens (token-docs.json)'
+    }]} rows={legacyMap.rows.map(row => ({
+      legacy: row.legacy,
+      decision: row.decision,
+      replacement: row.replacement,
+      live: row.tokenNamePrefix ? \`\${matchCount(row.tokenNamePrefix)} token(s) under "\${row.tokenNamePrefix}.*"\` : 'n/a — behavioural/ARIA decision, not a token'
+    }))} />
+    </Panel>
+}`,...m.parameters?.docs?.source}}},h=[`MigrationMatrix`]})))()}g();export{m as MigrationMatrix,h as __namedExportsOrder,p as default};
